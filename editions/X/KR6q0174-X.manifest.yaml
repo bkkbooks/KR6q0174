@@ -1,0 +1,312 @@
+canonical_identifier: bkk:krp/KR6q0174/X/v1
+canonical_location: https://kanripo.org/bkk/KR6q0174/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 萬法歸心錄
+  identifiers:
+    krp: KR6q0174
+    cbeta: X65n1288
+    cbeta_old_id: X65n1288
+    authorityid: CA0003283
+    json_key: X1288
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X65/X65n1288.xml
+    old_id: X65n1288
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0174_000-X.yaml, hash: 'sha256:68cb409a6c83acec82c0d7dfd678c53fbb37e875d5fb7128c59ef610c9ef387b'}
+  - {seq: 1, filename: KR6q0174_001-X.yaml, hash: 'sha256:180f81f006e5d162ac0a4cd5e05f258b0c1fee64fd3f29366479425a535710e1'}
+  - {seq: 2, filename: KR6q0174_002-X.yaml, hash: 'sha256:7fa1a956898a51e671aef4c121c882dec1932c0fe7d3a1df1df82e9f433cad28'}
+  - {seq: 3, filename: KR6q0174_003-X.yaml, hash: 'sha256:7a7e26cd8ad469a47433b25e6ad72fb8946c396289d514a25fef6cec48ad5302'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0174_000-X.markers.yaml, hash: 'sha256:1a688e2cfe4297a18b5fc0295c347b9acd8f4165c8d9f8e3a203904292cfa8d1'}
+  - {seq: 1, role: markers, filename: assets/KR6q0174_001-X.markers.yaml, hash: 'sha256:4fa4fccdd79e7b01f5a325f1d59ebae6900d90c7e16b4c519a29e7f0eb5ad6b0'}
+  - {seq: 2, role: markers, filename: assets/KR6q0174_002-X.markers.yaml, hash: 'sha256:721d216654cf59ccf098688216ddf30fac7c808de035852f8d692f31b552e874'}
+  - {seq: 3, role: markers, filename: assets/KR6q0174_003-X.markers.yaml, hash: 'sha256:c10dc20ab28c511f8e1df6b5d82271984c3ed84199387b2df3815b89b585cb68'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0174_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1288-A 萬法歸心錄序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0174_X_000-mulu-2
+    span:
+    - front
+    - 459
+    - 459
+  label: No. 1288-B 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0174_X_000-mulu-3
+    span:
+    - front
+    - 819
+    - 819
+  label: No. 1288-C 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0174_X_000-mulu-4
+    span:
+    - front
+    - 1347
+    - 1347
+  label: No. 1288-D 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0174_X_000-mulu-5
+    span:
+    - front
+    - 1606
+    - 1606
+  label: No. 1288-E 萬法歸心錄自敘
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0174_X_000-mulu-6
+    span:
+    - front
+    - 2036
+    - 2036
+  label: 萬法歸心錄目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0174_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 13120
+  label: 萬法歸心錄卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0174_X_001-mulu-1
+    span:
+    - body
+    - 33
+    - 33
+  label: 警省俗迷
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0174_X_001-mulu-2
+    span:
+    - body
+    - 2945
+    - 2945
+  label: 儒釋論理
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0174_X_001-mulu-3
+    span:
+    - body
+    - 9225
+    - 9225
+  label: 釋道辨偽
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0174_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 10875
+  label: 萬法歸心錄卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0174_X_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 頓悟修證
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0174_X_002-mulu-2
+    span:
+    - body
+    - 5700
+    - 5700
+  label: 教乘差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0174_X_002-mulu-3
+    span:
+    - body
+    - 9343
+    - 9343
+  label: 惟心淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0174_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 8044
+  label: 萬法歸心錄卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0174_X_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 禪分五宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0174_X_003-mulu-2
+    span:
+    - body
+    - 78
+    - 78
+  label: 臨濟(鎮州慧照義玄禪師六祖下第五世)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0174_X_003-mulu-3
+    span:
+    - body
+    - 1783
+    - 1783
+  label: 曹洞(瑞州洞山良价悟本禪師六祖下第五世撫州曹山元證本寂禪師六祖下第六世)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0174_X_003-mulu-4
+    span:
+    - body
+    - 2501
+    - 2501
+  label: 雲門(詔州雲門山匡真文偃禪師六祖下第七世)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0174_X_003-mulu-5
+    span:
+    - body
+    - 2737
+    - 2737
+  label: 溈仰(潭州溈山大圓靈祐禪師六祖下第四世袁州仰山智通慧寂禪師六祖下第五世)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0174_X_003-mulu-6
+    span:
+    - body
+    - 3102
+    - 3102
+  label: 法眼(金陵清涼院文益禪師六祖下第九世諡號大法眼)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0174_X_003-mulu-7
+    span:
+    - body
+    - 3397
+    - 3397
+  label: 十魔亂正
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0174_X_003-mulu-8
+    span:
+    - body
+    - 5065
+    - 5065
+  label: 經語引證
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0174_X_003-mulu-9
+    span:
+    - body
+    - 5738
+    - 5738
+  label: 七佛偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0174_X_003-mulu-10
+    span:
+    - body
+    - 5980
+    - 5980
+  label: 佛經已明祖語述後
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0174_X_003-mulu-11
+    span:
+    - body
+    - 7164
+    - 7164
+  label: 勸善印施
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0174_X_003-mulu-12
+    span:
+    - body
+    - 7719
+    - 7719
+  label: No. 1288-F 䟦
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0174_X_003-mulu-13
+    span:
+    - body
+    - 7893
+    - 7893
+  label: No. 1288-G 䟦
+  type: mulu
+  level: 1
+hash: sha256:731bc946e90f4cd9ce1b1986ea2be9b4339ae526d533a7f5f73c9a7b06b1968b

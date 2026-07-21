@@ -21,12 +21,12 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0174_000.yaml, hash: 'sha256:9caf80038367fb2fa38837738e6364bc34fe5a5872113736a0040e3af3207fc8'}
+  - {seq: 0, filename: KR6q0174_000.yaml, hash: 'sha256:e9c0340a19c451e1f5d7c0af61f5888b87427474818e5dc3c318983f0bf15619'}
   - {seq: 1, filename: KR6q0174_001.yaml, hash: 'sha256:ae80314be0bea79c80ee8b7a0b0586cf94378c37c0e23defc6e07448594b4df3'}
   - {seq: 2, filename: KR6q0174_002.yaml, hash: 'sha256:57aaa8ede1162a63641ce0a49e633ade4bb18206dd0053ab704946b6469afc71'}
   - {seq: 3, filename: KR6q0174_003.yaml, hash: 'sha256:0284b1235f1e933dcacdda1eed3adf50315a04da2b06f47147ed9421dc7aa75a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0174_000.markers.yaml, hash: 'sha256:b9a6dee7342aca70a45a10af9c9c2706f19f90744ca74adbd498411c2c440cdd'}
+  - {seq: 0, role: markers, filename: assets/KR6q0174_000.markers.yaml, hash: 'sha256:db958c3680266ba8d708f1b5631bb389fb9f68464bbe09c6080ff450dc139f6c'}
   - {seq: 1, role: markers, filename: assets/KR6q0174_001.markers.yaml, hash: 'sha256:d9769d7fecd6a9ce20b08457d11410c5a74a6723bd0269ab8a0357787aa25fe0'}
   - {seq: 2, role: markers, filename: assets/KR6q0174_002.markers.yaml, hash: 'sha256:eee80386ef72b0b34b0002d515ce1bb07d3451e97081e5aa7099beabfecaceea'}
   - {seq: 3, role: markers, filename: assets/KR6q0174_003.markers.yaml, hash: 'sha256:7f066131894795d19219371e8148d4de3812d02113d632a17a0f9b815ee62267'}
@@ -35,7 +35,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0174_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1288-A 萬法歸心錄序
@@ -45,7 +45,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0174_X_000-mulu-2
     span:
-    - front
+    - body
     - 459
     - 459
   label: No. 1288-B 序
@@ -55,7 +55,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0174_X_000-mulu-3
     span:
-    - front
+    - body
     - 819
     - 819
   label: No. 1288-C 序
@@ -65,7 +65,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0174_X_000-mulu-4
     span:
-    - front
+    - body
     - 1347
     - 1347
   label: No. 1288-D 序
@@ -75,7 +75,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0174_X_000-mulu-5
     span:
-    - front
+    - body
     - 1606
     - 1606
   label: No. 1288-E 萬法歸心錄自敘
@@ -85,7 +85,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0174_X_000-mulu-6
     span:
-    - front
+    - body
     - 2036
     - 2036
   label: 萬法歸心錄目次
@@ -311,7 +311,7 @@ table_of_contents:
   label: No. 1288-G 䟦
   type: mulu
   level: 1
-hash: sha256:a0a481637af4ec80d6ef2b608f982fbf25f56f2105f767d0d671b050e911cf63
+hash: sha256:fd8a7d627fcb6c2fd0c86db9d9e8bebf392f3e20de2afe21d29be044ec3fcca7
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
